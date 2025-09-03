@@ -2,7 +2,7 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "./components/Layout";
 import { ThemeProvider } from "./context/ThemeContext";
 
-import Home from "./pages/Home";
+import Home from "./Pages/Home";
 import About from "./pages/About";
 import Contact from "./Pages/Contact";
 import ErrorPage from "./pages/ErrorPage";
