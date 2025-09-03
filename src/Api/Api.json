@@ -1,0 +1,440 @@
+{
+  "classes": [
+    {
+      "class": 5,
+      "subjects": [
+        {
+          "name": "English",
+          "class": 5,
+          "description": "Develops reading, writing, and comprehension skills.",
+          "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Urdu",
+          "class": 5,
+          "description": "Focuses on grammar, composition, and literature.",
+          "image": "/images/class5/urdu5.jpeg"
+        },
+        {
+          "name": "Mathematics",
+          "class": 5,
+          "description": "Covers basic arithmetic, geometry, and problem-solving.",
+          "image": "/images/class5/math5.jpg"
+        },
+        {
+          "name": "Science",
+          "class": 5,
+          "description": "Introduces concepts of biology, physics, and chemistry.",
+          "image": "/images/class5/science5.jpeg"
+        },
+        {
+          "name": "Social Studies",
+          "class": 5,
+          "description": "Explores history, geography, and civics.",
+          "image": "/images/class5/social5.webp"
+        },
+        {
+          "name": "Islamic Studies",
+          "class": 5,
+          "description": "Teaches the basics of Islam, including prayers and ethics.",
+          "image": "/images/class5/iskamic5.jpg"
+        },
+        {
+          "name": "Computer Science",
+          "class": 5,
+          "description": "Introduces basic computer skills and applications.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60"
+        }
+      ]
+    },
+    {
+      "class": 6,
+      "subjects": [
+        {
+          "name": "English",
+          "class": 6,
+          "description": "Enhances advanced reading, writing, and comprehension skills.",
+          "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Urdu",
+          "class": 6,
+          "description": "Delves deeper into grammar, composition, and literature.",
+          "image": "/images/class6/urdu6.jpeg"
+        },
+        {
+          "name": "Mathematics",
+          "class": 6,
+          "description": "Introduces algebra, geometry, and data handling.",
+          "image": "/images/class6/math6.jpeg"
+        },
+        {
+          "name": "Science",
+          "class": 6,
+          "description": "Expands on biology, physics, and chemistry concepts.",
+          "image": "/images/class6/science6.webp"
+        },
+        {
+          "name": "Social Studies",
+          "class": 6,
+          "description": "Studies history, geography, and civics in more detail.",
+          "image": "/images/class6/social6.jpeg"
+        },
+        {
+          "name": "Islamic Studies",
+          "class": 6,
+          "description": "Continues teachings on Islamic principles and ethics.",
+          "image": "/images/class6/islamic6.jpeg"
+        },
+        {
+          "name": "Computer Science",
+          "class": 6,
+          "description": "Covers intermediate computer skills and programming basics.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60"
+        }
+      ]
+    },
+    {
+      "class": 7,
+      "subjects": [
+        {
+          "name": "English",
+          "class": 7,
+          "description": "Advanced reading, writing, comprehension, and grammar skills.",
+          "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Urdu",
+          "class": 7,
+          "description": "Focus on literature, poetry, and advanced grammar concepts.",
+          "image": "/images/class7/rdu7.webp"
+        },
+        {
+          "name": "Mathematics",
+          "class": 7,
+          "description": "Covers algebra, geometry, fractions, and word problems.",
+          "image": "/images/class7/h7.jpg"
+        },
+        {
+          "name": "Science",
+          "class": 7,
+          "description": "Introduces physics, chemistry, and biology at middle school level.",
+          "image": "/images/class7/science7.webp"
+        },
+        {
+          "name": "History",
+          "class": 7,
+          "description": "World history and Pakistan history overview for middle school.",
+          "image": "/images/class7/history7.jpeg"
+        },
+        {
+          "name": "Geography",
+          "class": 7,
+          "description": "Physical and political geography concepts of Pakistan and world.",
+          "image": "https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Islamic Studies",
+          "class": 7,
+          "description": "Detailed teachings on Islamic ethics, history, and principles.",
+          "image": "/images/class7/islamic7.jpeg"
+        },
+        {
+          "name": "Computer Science",
+          "class": 7,
+          "description": "Intermediate computer applications and basics of coding.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60"
+        }
+      ]
+    },
+    {
+      "class": 8,
+      "subjects": [
+        {
+          "name": "English",
+          "class": 8,
+          "description": "Enhanced literature, comprehension, and essay writing skills.",
+          "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Urdu",
+          "class": 8,
+          "description": "Advanced grammar, prose, poetry, and literature studies.",
+          "image": "/images/class8/urdu8.jpeg"
+        },
+        {
+          "name": "Mathematics",
+          "class": 8,
+          "description": "Algebra, geometry, probability, and data handling for middle school.",
+          "image": "/images/class8/math8.jpeg"
+        },
+        {
+          "name": "Science",
+          "class": 8,
+          "description": "Intermediate physics, chemistry, and biology concepts.",
+          "image": "/images/class8/science8.jpeg"
+        },
+        {
+          "name": "History",
+          "class": 8,
+          "description": "History of Pakistan and world civilizations.",
+          "image": "/images/class8/history8.jpeg"
+        },
+        {
+          "name": "Geography",
+          "class": 8,
+          "description": "Focus on physical geography, maps, climate, and population.",
+          "image": "https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Islamic Studies",
+          "class": 8,
+          "description": "In-depth Quranic studies and Islamic history.",
+          "image": "/images/class8/islamic8.jpg"
+        },
+        {
+          "name": "Computer Science",
+          "class": 8,
+          "description": "Intermediate programming and computer literacy.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60"
+        }
+      ]
+    },
+    {
+      "class": 9,
+      "subjects": [
+        {
+          "name": "English",
+          "class": 9,
+          "description": "Comprehension, literature, and writing for secondary level.",
+          "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Urdu",
+          "class": 9,
+          "description": "Advanced Urdu literature, poetry, and essay writing.",
+          "image": "/images/class9/urdu9.jpeg"
+        },
+        {
+          "name": "Mathematics",
+          "class": 9,
+          "description": "Algebra, geometry, statistics, and introductory trigonometry.",
+          "image": "/images/class9/math9.jpeg"
+        },
+        {
+          "name": "Physics",
+          "class": 9,
+          "description": "Basic mechanics, motion, energy, and light concepts.",
+          "image": "/images/class9/physics9.jpeg"
+        },
+        {
+          "name": "Chemistry",
+          "class": 9,
+          "description": "Introduction to chemical reactions, elements, and compounds.",
+          "image": "/images/class9/chemistry9.jpeg"
+        },
+        {
+          "name": "Biology",
+          "class": 9,
+          "description": "Study of cells, human body, plants, and animals.",
+          "image": "/images/class9/bio9.jpeg"
+        },
+        {
+          "name": "Pakistan Studies",
+          "class": 9,
+          "description": "History, geography, and culture of Pakistan.",
+          "image": "/images/class9/pak9.jpeg"
+        },
+        {
+          "name": "Islamic Studies",
+          "class": 9,
+          "description": "Detailed Islamic teachings and history.",
+          "image": "/images/class9/islamic9.jpeg"
+        },
+        {
+          "name": "Computer Science",
+          "class": 9,
+          "description": "Programming basics, computer applications, and data handling.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60"
+        }
+      ]
+    },
+    {
+      "class": 10,
+      "subjects": [
+        {
+          "name": "English",
+          "class": 10,
+          "description": "Advanced literature, comprehension, essay, and grammar for secondary level.",
+          "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Urdu",
+          "class": 10,
+          "description": "Comprehensive Urdu literature, poetry, and composition.",
+          "image": "/images/class10/urdu10.jpeg"
+        },
+        {
+          "name": "Mathematics",
+          "class": 10,
+          "description": "Algebra, geometry, statistics, trigonometry, and problem-solving.",
+          "image": "/images/class10/math10.jpeg"
+        },
+        {
+          "name": "Physics",
+          "class": 10,
+          "description": "Mechanics, motion, energy, light, and electricity.",
+          "image": "/images/class10/physics10.jpeg"
+        },
+        {
+          "name": "Chemistry",
+          "class": 10,
+          "description": "Chemical reactions, elements, compounds, and periodic table.",
+          "image": "/images/class10/chemistry10.jpeg"
+        },
+        {
+          "name": "Biology",
+          "class": 10,
+          "description": "Human body, plants, animals, and cellular biology.",
+          "image": "/images/class10/bio10.jpeg"
+        },
+        {
+          "name": "Pakistan Studies",
+          "class": 10,
+          "description": "History, geography, and culture of Pakistan at secondary level.",
+          "image": "/images/class10/pak10.jpeg"
+        },
+        {
+          "name": "Islamic Studies",
+          "class": 10,
+          "description": "In-depth study of Islamic teachings and history.",
+          "image": "/images/class10/islamic10.jpeg"
+        },
+        {
+          "name": "Computer Science",
+          "class": 10,
+          "description": "Programming, databases, and computer applications.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60"
+        }
+      ]
+    },
+    {
+      "class": 11,
+      "subjects": [
+        {
+          "name": "English",
+          "class": 11,
+          "description": "Advanced English for intermediate level, comprehension, essay, and literature.",
+          "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Urdu",
+          "class": 11,
+          "description": "Urdu literature, poetry, prose, and advanced composition.",
+          "image": "/images/class11/urdu11.jpeg"
+        },
+        {
+          "name": "Mathematics",
+          "class": 11,
+          "description": "Advanced algebra, calculus, geometry, and statistics.",
+          "image": "/images/class11/math11.jpeg"
+        },
+        {
+          "name": "Physics",
+          "class": 11,
+          "description": "Mechanics, thermodynamics, waves, and electricity concepts.",
+          "image":"/images/class11/physics11.jpeg"
+        },
+        {
+          "name": "Chemistry",
+          "class": 11,
+          "description": "Physical, organic, and inorganic chemistry concepts.",
+          "image": "/images/class11/chemistry11.jpeg"
+        },
+        {
+          "name": "Biology",
+          "class": 11,
+          "description": "Botany, zoology, genetics, and human physiology.",
+          "image": "/images/class11/bio11.jpeg"
+        },
+        {
+          "name": "Pakistan Studies",
+          "class": 11,
+          "description": "Advanced history, geography, and culture of Pakistan.",
+          "image": "/images/class11/pak11.jpeg"
+        },
+        {
+          "name": "Islamic Studies",
+          "class": 11,
+          "description": "Deep study of Islamic history, ethics, and jurisprudence.",
+          "image": "/images/class11/islamic11.jpeg"
+        },
+        {
+          "name": "Computer Science",
+          "class": 11,
+          "description": "Programming, databases, web development basics.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60"
+        }
+      ]
+    },
+    {
+      "class": 12,
+      "subjects": [
+        {
+          "name": "English",
+          "class": 12,
+          "description": "Advanced English, literature, writing, and comprehension for intermediate level.",
+          "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=60"
+        },
+        {
+          "name": "Urdu",
+          "class": 12,
+          "description": "Urdu literature, poetry, prose, and advanced composition.",
+          "image": "/images/class12/urdu12.jpeg"
+        },
+        {
+          "name": "Mathematics",
+          "class": 12,
+          "description": "Advanced calculus, algebra, geometry, and statistics for intermediate students.",
+          "image": "/images/class12/math12.jpeg"
+        },
+        {
+          "name": "Physics",
+          "class": 12,
+          "description": "Advanced mechanics, thermodynamics, waves, electricity, and optics.",
+          "image":"/images/class12/physics12.png"
+        },
+        {
+          "name": "Chemistry",
+          "class": 12,
+          "description": "Physical, organic, inorganic, and analytical chemistry.",
+          "image":"/images/class12/chemistry12.jpeg"
+        },
+        {
+          "name": "Biology",
+          "class": 12,
+          "description": "Advanced botany, zoology, genetics, and human physiology.",
+          "image": "/images/class12/bio12.jpeg"
+        },
+        {
+          "name": "Pakistan Studies",
+          "class": 12,
+          "description": "History, politics, and geography of Pakistan at higher secondary level.",
+          "image": "/images/class12/pak12.jpeg"
+        },
+        {
+          "name": "Islamic Studies",
+          "class": 12,
+          "description": "Comprehensive Islamic teachings, ethics, and history.",
+          "image": "/images/class12/islamic12.jpeg"
+        },
+        {
+          "name": "Computer Science",
+          "class": 12,
+          "description": "Advanced programming, databases, web development, and IT concepts.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60"
+        }
+      ]
+    }
+  ]
+}
