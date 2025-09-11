@@ -25,7 +25,7 @@ const Home = () => {
           <h1 className="text-5xl md:text-6xl font-extrabold mb-6 leading-tight">
             Welcome to{" "}
             <span className="text-blue-600 dark:text-blue-400">
-              Our Academy
+              Our Academ
             </span>
           </h1>
           <p className="text-lg md:text-xl mb-8 text-gray-600 dark:text-gray-300">

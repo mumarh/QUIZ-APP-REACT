@@ -1,0 +1,9 @@
+{
+  "appId": "com.umar.quiz",
+  "appName": "Quiz",
+  "webDir": "dist",
+  "server": {
+    "url": "https://quiz-mumarh.netlify.app",
+    "cleartext": true
+  }
+}
